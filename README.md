@@ -201,5 +201,6 @@ CampusNest is pre-architected for Google Cloud Firestore. To connect live data:
 4. Replace `mockDataService.ts` with `firestoreService.ts` implementing `IAccommodationRepository`, `ICollegeRepository`, and `IMessRepository`.
 5. Since all components and the recommendation engine consume repository interfaces, **zero UI or algorithm changes are needed!**
 
-#   C a m p u s N e s t K o l h a p u r  
+#   C a m p u s N e s t K o l h a p u r 
  
+YFYQSS 
